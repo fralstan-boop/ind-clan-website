@@ -1,0 +1,12 @@
+# ── Secrets (NEVER commit this file) ──────────────────────
+.env
+
+# ── Node modules ──────────────────────────────────────────
+node_modules/
+npm-debug.log*
+
+# ── OS / editor junk ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.local
+.vscode/settings.json

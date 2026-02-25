@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="IND Clan – India's premier Territorial.io clan. Strategic unity, tactical dominance." />
+    <title>IND Clan – Territorial.io</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+    <script
+        src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Global overlays -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="vignette-overlay" aria-hidden="true"></div>
+    <!-- Ambient light sources -->
+    <div class="ambient-light light-saffron" aria-hidden="true"></div>
+    <div class="ambient-light light-green" aria-hidden="true"></div>
+    <div class="ambient-light light-purple" aria-hidden="true"></div>
+
+    <!-- NAVBAR — floating glass -->
+    <nav id="navbar">
+        <div class="nav-glass">
+            <div class="nav-logo">
+                <span class="logo-ind">IND</span>
+                <span class="logo-dot">·</span>
+                <span class="logo-tag">TERRITORIAL.IO</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">Intel</a></li>
+                <li><a href="#stats">Stats</a></li>
+                <li><a href="#intel">Live</a></li>
+                <li><a href="#command">Command</a></li>
+                <li><a href="#archive">Archive</a></li>
+                <li><a href="#join" class="nav-cta">Join IND</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO — split glass panel -->
+    <section id="hero">
+        <div class="hero-panel glass-panel">
+            <div class="hero-left">
+                <div class="hero-badge reveal-up" style="--delay:.1s">
+                    <span class="badge-dot"></span>
+                    TERRITORIAL.IO &nbsp;·&nbsp; INDIA DIVISION
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-ind">IND</span>
+                    <span class="title-clan">CLAN</span>
+                </h1>
+                <p class="hero-sub reveal-up" style="--delay:.7s">Strategic Unity. Tactical Dominance.</p>
+                <p class="hero-quip reveal-up" style="--delay:.85s">
+                    We coordinate. We calculate. We don't panic-send 10%.
+                    <em>We're not animals.</em>
+                </p>
+                <div class="hero-actions reveal-up" style="--delay:1s">
+                    <a href="#command" class="btn btn-glass-primary">View Command</a>
+                    <a href="https://dsc.gg/indtt" target="_blank" rel="noopener" class="btn btn-glass-outline"
+                        id="heroDiscordBtn">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 00-.079.036c-.21.369-.444.85-.608 1.23a18.566 18.566 0 00-5.487 0 12.36 12.36 0 00-.617-1.23A.077.077 0 008.562 3c-1.714.29-3.354.8-4.885 1.491a.07.07 0 00-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 00.031.055 20.03 20.03 0 005.993 2.98.078.078 0 00.084-.026c.36-.687.772-1.341 1.225-1.962a.074.074 0 00-.041-.105 13.2 13.2 0 01-1.872-.878.075.075 0 01-.008-.125c.126-.093.252-.19.372-.287a.075.075 0 01.078-.01c3.927 1.764 8.18 1.764 12.061 0a.075.075 0 01.079.009c.12.098.245.195.372.288a.075.075 0 01-.006.125c-.598.344-1.22.635-1.873.877a.075.075 0 00-.041.105c.36.687.772 1.341 1.225 1.962a.077.077 0 00.084.028 19.96 19.96 0 006.002-2.981.076.076 0 00.032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 00-.031-.028z" />
+                        </svg>
+                        Enter Discord HQ
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="orb-container">
+                    <div class="orb"></div>
+                    <div class="orb-ring ring-1"></div>
+                    <div class="orb-ring ring-2"></div>
+                    <div class="orb-ring ring-3"></div>
+                    <!-- Grid lines for tactical feel -->
+                    <svg class="tactical-grid" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+                        <circle cx="150" cy="150" r="120" stroke="rgba(92,107,192,0.12)" stroke-width="0.5" />
+                        <circle cx="150" cy="150" r="80" stroke="rgba(92,107,192,0.08)" stroke-width="0.5" />
+                        <circle cx="150" cy="150" r="40" stroke="rgba(92,107,192,0.05)" stroke-width="0.5" />
+                        <line x1="150" y1="20" x2="150" y2="280" stroke="rgba(92,107,192,0.06)" stroke-width="0.5" />
+                        <line x1="20" y1="150" x2="280" y2="150" stroke="rgba(92,107,192,0.06)" stroke-width="0.5" />
+                        <line x1="50" y1="50" x2="250" y2="250" stroke="rgba(92,107,192,0.04)" stroke-width="0.5" />
+                        <line x1="250" y1="50" x2="50" y2="250" stroke="rgba(92,107,192,0.04)" stroke-width="0.5" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint reveal-up" style="--delay:1.3s">
+            <span>Scroll to discover</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">// INTEL BRIEFING</div>
+            <h2 class="section-title reveal-up">What Is <span class="accent">IND</span>?</h2>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <p><strong>IND</strong> is an Indian Territorial.io clan where we actually communicate before
+                        launching an attack. Revolutionary concept, we know.</p>
+                    <p>Born from the frustration of watching random teammates merge into enemies mid-game and then
+                        vanish offline, IND was formed to prove that a coordinated Indian clan can dominate — not just
+                        participate.</p>
+                    <p>We play with strategy, we talk before we strike, and we absolutely do not gift territory to
+                        someone who just declared war five seconds ago. Diplomacy first. Domination second. Screenshot
+                        after.</p>
+                    <p>We're not just a clan. We're proof that the subcontinent hits different when it's unified.</p>
+                </div>
+                <div class="about-pillars reveal-right">
+                    <div class="pillar glass-card">
+                        <div class="pillar-icon">⚔️</div>
+                        <h3>Strategic Play</h3>
+                        <p>We plan. We coordinate. We execute. In that exact order.</p>
+                    </div>
+                    <div class="pillar glass-card">
+                        <div class="pillar-icon">🤝</div>
+                        <h3>Diplomatic First</h3>
+                        <p>We try peace before war. Not weakness — efficiency.</p>
+                    </div>
+                    <div class="pillar glass-card">
+                        <div class="pillar-icon">🇮🇳</div>
+                        <h3>India Division</h3>
+                        <p>Proudly Indian-origin. One billion reasons not to mess with us.</p>
+                    </div>
+                    <div class="pillar glass-card">
+                        <div class="pillar-icon">🧠</div>
+                        <h3>No Yolo Attacks</h3>
+                        <p>Every push is planned. Every retreat is tactical. Every screenshot is glorious.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">// TACTICAL READOUT</div>
+            <h2 class="section-title reveal-up">The <span class="accent">Numbers</span></h2>
+            <p class="section-sub reveal-up">Live metrics. Computed from real API data. No guessing.</p>
+            <div class="stats-grid">
+                <div class="stat-card glass-card reveal-up" style="--delay:0s">
+                    <div class="stat-number" id="statCurrentRating">--</div>
+                    <div class="stat-label">Current Rating</div>
+                    <div class="stat-desc">The latest clan rating. Updated every session.</div>
+                </div>
+                <div class="stat-card glass-card reveal-up" style="--delay:.1s">
+                    <div class="stat-number" id="statPeakRating">--</div>
+                    <div class="stat-label">Peak Rating</div>
+                    <div class="stat-desc">The highest point we've ever touched. We remember.</div>
+                </div>
+                <div class="stat-card glass-card reveal-up" style="--delay:.2s">
+                    <div class="stat-number" id="statTotalGrowth">--</div>
+                    <div class="stat-label">Total Growth</div>
+                    <div class="stat-desc">Net rating change across the entire timeframe.</div>
+                </div>
+                <div class="stat-card glass-card reveal-up" style="--delay:.3s">
+                    <div class="stat-number" id="statMomentum">--</div>
+                    <div class="stat-label">Momentum</div>
+                    <div class="stat-desc">Last 5 data points trend. Are we climbing or sliding?</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE TACTICAL INTEL -->
+    <section id="intel" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">// LIVE TACTICAL INTEL</div>
+            <h2 class="section-title reveal-up">Rating <span class="accent">History</span></h2>
+            <p class="section-sub reveal-up">Yes, we check this more obsessively than our exam results.</p>
+            <div class="intel-panel glass-panel reveal-up">
+                <!-- Loading -->
+                <div class="intel-state" id="intelLoading">
+                    <div class="shimmer-wrap">
+                        <div class="shimmer-bar" style="width:35%;height:1.1rem;margin-bottom:.6rem"></div>
+                        <div class="shimmer-bar" style="width:55%;height:.75rem;margin-bottom:2.5rem"></div>
+                        <div class="shimmer-bar" style="width:100%;height:260px;border-radius:12px"></div>
+                    </div>
+                    <p class="intel-status-text blink-text">Scanning battlefield telemetry…</p>
+                </div>
+                <!-- Error -->
+                <div class="intel-state hidden" id="intelError">
+                    <div class="intel-error-inner">
+                        <div class="error-icon-wrap">⚡</div>
+                        <p class="error-title">Signal lost. Awaiting transmission…</p>
+                        <p class="error-sub">API offline or credentials not configured in <code>.env</code>. Start the
+                            backend with valid <code>ACCOUNT_NAME</code> and <code>PASSWORD</code>.</p>
+                        <button class="btn btn-glass-outline retry-btn" id="retryBtn"
+                            style="margin-top:1.5rem;font-size:.85rem">↺ Retry Connection</button>
+                    </div>
+                </div>
+                <!-- Data -->
+                <div class="intel-state hidden" id="intelData">
+                    <div class="intel-header">
+                        <div class="intel-meta">
+                            <span class="intel-label">CURRENT RATING</span>
+                            <div class="intel-rating-row">
+                                <span class="intel-rating" id="intelRating">—</span>
+                                <span class="delta-indicator" id="deltaIndicator"></span>
+                            </div>
+                            <span class="intel-timestamp" id="intelTimestamp">Last updated: —</span>
+                        </div>
+                        <div class="intel-controls">
+                            <select id="timeframeSelect" class="war-filter-select" title="Timeframe">
+                                <option value="D1" selected>Daily (D1)</option>
+                                <option value="H4">4-Hour (H4)</option>
+                                <option value="H1">Hourly (H1)</option>
+                                <option value="W1">Weekly (W1)</option>
+                            </select>
+                            <span class="source-badge" id="sourceBadge"></span>
+                            <span class="update-pulse" id="updatePulse"><span
+                                    class="up-dot"></span><span>UPDATED</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Analytics stat cards -->
+                    <div class="intel-stats-row">
+                        <div class="intel-stat-card glass-card">
+                            <span class="intel-stat-label">PEAK RATING</span>
+                            <span class="intel-stat-value peak" id="statPeak">—</span>
+                        </div>
+                        <div class="intel-stat-card glass-card">
+                            <span class="intel-stat-label">LOWEST RATING</span>
+                            <span class="intel-stat-value low" id="statLow">—</span>
+                        </div>
+                        <div class="intel-stat-card glass-card">
+                            <span class="intel-stat-label">TOTAL GROWTH</span>
+                            <span class="intel-stat-value growth" id="statGrowth">—</span>
+                        </div>
+                    </div>
+
+                    <div class="chart-container"><canvas id="ratingChart"></canvas></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMAND -->
+    <section id="command" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">// CHAIN OF COMMAND</div>
+            <h2 class="section-title reveal-up">Meet the <span class="accent">Command</span></h2>
+            <p class="section-sub reveal-up">The four players currently carrying the monthly leaderboard — and
+                occasionally the entire lobby.</p>
+            <div class="command-grid">
+                <div class="member-card glass-card reveal-up" style="--delay:0s">
+                    <div class="member-rank">I</div>
+                    <div class="monthly-badge">Top 4 — Monthly</div>
+                    <div class="member-avatar" style="--avatar-hue:40"><span>DB</span></div>
+                    <div class="member-info">
+                        <div class="member-role">Supreme Commander</div>
+                        <div class="member-name">[IND] DIVBUSTER</div>
+                        <div class="member-desc">The brain behind most of our victories — and all of our ambitious
+                            ideas. Reads the map like a chessboard. Punishes overextension instantly. If he marks you as
+                            target, start praying to your spawn point.<em>Strategy level: Illegal in 12 countries.</em>
+                        </div>
+                        <div class="member-tag">◈ LEADER &nbsp;◈ MAP CONTROL</div>
+                    </div>
+                </div>
+                <div class="member-card glass-card reveal-up" style="--delay:.1s">
+                    <div class="member-rank">II</div>
+                    <div class="monthly-badge">Top 4 — Monthly</div>
+                    <div class="member-avatar" style="--avatar-hue:145"><span>RZ</span></div>
+                    <div class="member-info">
+                        <div class="member-role">Strike Architect</div>
+                        <div class="member-name">[IND] RIZZ</div>
+                        <div class="member-desc">Master of perfectly timed pushes. Appears quiet… until half the lobby
+                            disappears. Knows exactly when to wait — and when to send 70%.<em>Patience weaponized.</em>
+                        </div>
+                        <div class="member-tag">◈ TACTICAL TIMING &nbsp;◈ LATE-GAME CLOSER</div>
+                    </div>
+                </div>
+                <div class="member-card glass-card reveal-up" style="--delay:.2s">
+                    <div class="member-rank">III</div>
+                    <div class="monthly-badge">Top 4 — Monthly</div>
+                    <div class="member-avatar" style="--avatar-hue:210"><span>DF</span></div>
+                    <div class="member-info">
+                        <div class="member-role">Field Executor</div>
+                        <div class="member-name">[IND] DUTIFLY</div>
+                        <div class="member-desc">If there's a coordinated attack happening, he's already there. Doesn't
+                            ask questions mid-push. Just calculates, sends, and watches borders collapse.<em>On the
+                                field 24/7.</em></div>
+                        <div class="member-tag">◈ OFFENSIVE OPS &nbsp;◈ FAST RESPONSE</div>
+                    </div>
+                </div>
+                <div class="member-card glass-card reveal-up" style="--delay:.3s">
+                    <div class="member-rank">IV</div>
+                    <div class="monthly-badge">Top 4 — Monthly</div>
+                    <div class="member-avatar" style="--avatar-hue:0"><span>UN</span></div>
+                    <div class="member-info">
+                        <div class="member-role">Shadow Operative</div>
+                        <div class="member-name">[IND] UNKNOWN</div>
+                        <div class="member-desc">No one sees him build. No one sees him scale. Then suddenly he's top 3
+                            and nobody knows how.<em>Silent growth. Sudden domination.</em></div>
+                        <div class="member-tag">◈ STEALTH SCALING &nbsp;◈ ENDGAME PRESSURE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAR ARCHIVE -->
+    <section id="archive" class="section">
+        <div class="container">
+            <div class="section-label reveal-up">// LIVE INTELLIGENCE FEED</div>
+            <h2 class="section-title reveal-up">War <span class="accent">Archive</span></h2>
+            <div class="archive-controls reveal-up">
+                <p class="section-sub" style="margin-bottom:0">Pulled live from Discord. Auto-updates every 60 seconds.
+                </p>
+                <div class="archive-filter-row">
+                    <span class="war-source-badge" id="warSourceBadge"></span>
+                    <select id="warTimeFilter" class="war-filter-select">
+                        <option value="all">All Time</option>
+                        <option value="7d" selected>Last 7 Days</option>
+                        <option value="24h">Last 24h</option>
+                    </select>
+                </div>
+            </div>
+            <div class="archive-table-wrap glass-panel reveal-up">
+                <div class="archive-header">
+                    <span>CLAN</span><span>MAP</span><span>POINTS</span><span>RATING Δ</span><span>TIME</span>
+                </div>
+
+                <!-- Loading state -->
+                <div id="archiveLoading" class="archive-state">
+                    <div class="shimmer-wrap" style="padding:1rem 1.5rem;gap:.8rem">
+                        <div class="shimmer-bar" style="height:18px;width:100%"></div>
+                        <div class="shimmer-bar" style="height:18px;width:90%"></div>
+                        <div class="shimmer-bar" style="height:18px;width:95%"></div>
+                        <div class="shimmer-bar" style="height:18px;width:85%"></div>
+                    </div>
+                </div>
+
+                <!-- Error state -->
+                <div id="archiveError" class="archive-state hidden">
+                    <div class="intel-error-inner" style="padding:2rem 1rem">
+                        <div class="error-icon-wrap">📡</div>
+                        <div class="error-title">Feed Unavailable</div>
+                        <div class="error-sub">Unable to pull war logs. <button class="btn btn-glass-outline retry-btn"
+                                id="warRetryBtn" style="margin-top:.8rem;padding:.4rem 1rem;font-size:.8rem">↻
+                                Retry</button></div>
+                    </div>
+                </div>
+
+                <!-- Empty state -->
+                <div id="archiveEmpty" class="archive-state hidden">
+                    <div class="intel-error-inner" style="padding:2rem 1rem">
+                        <div class="error-icon-wrap">🔍</div>
+                        <div class="error-title">No entries found</div>
+                        <div class="error-sub">No war logs match the selected timeframe.</div>
+                    </div>
+                </div>
+
+                <!-- Dynamic rows -->
+                <div id="archiveBody"></div>
+
+                <!-- Footer -->
+                <div class="archive-footer" id="archiveFooter" style="display:none">
+                    <span id="archiveTotal">TOTAL: 0</span>
+                    <span id="archiveAvgDelta">AVG Δ: —</span>
+                    <span>⬛ LIVE FEED · AUTO-REFRESH</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN -->
+    <section id="join" class="section join-section">
+        <div class="container join-inner">
+            <div class="section-label reveal-up" style="text-align:center">// RECRUITMENT PORTAL</div>
+            <h2 class="section-title reveal-up" style="text-align:center">Join the <span class="accent">Command</span>
+            </h2>
+            <p class="join-intro reveal-up">We're not looking for territory-hungry lone wolves who attack everything on
+                sight. We're looking for people who know the difference between a tactical retreat and running away. If
+                that sounds like you — welcome home.</p>
+            <div class="requirements-grid reveal-up">
+                <div class="req-card glass-card">
+                    <div class="req-number">01</div>
+                    <h3>Strategic Awareness</h3>
+                    <p>You understand borders, troop ratios, and why sending 5% into a fortified enemy is an offense
+                        against strategy.</p>
+                </div>
+                <div class="req-card glass-card">
+                    <div class="req-number">02</div>
+                    <h3>Team Coordination</h3>
+                    <p>You join the Discord. You read the plan. You execute the plan. Revolutionary stuff, we know.</p>
+                </div>
+                <div class="req-card glass-card">
+                    <div class="req-number">03</div>
+                    <h3>Respect for Diplomacy</h3>
+                    <p>Allies are assets. Don't backstab your own people. Don't be that guy. We all know that guy.</p>
+                </div>
+            </div>
+            <div class="join-cta reveal-up">
+                <a href="https://dsc.gg/indtt" target="_blank" rel="noopener" class="btn btn-discord-glass"
+                    id="joinDiscordBtn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 00-.079.036c-.21.369-.444.85-.608 1.23a18.566 18.566 0 00-5.487 0 12.36 12.36 0 00-.617-1.23A.077.077 0 008.562 3c-1.714.29-3.354.8-4.885 1.491a.07.07 0 00-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 00.031.055 20.03 20.03 0 005.993 2.98.078.078 0 00.084-.026c.36-.687.772-1.341 1.225-1.962a.074.074 0 00-.041-.105 13.2 13.2 0 01-1.872-.878.075.075 0 01-.008-.125c.126-.093.252-.19.372-.287a.075.075 0 01.078-.01c3.927 1.764 8.18 1.764 12.061 0a.075.075 0 01.079.009c.12.098.245.195.372.288a.075.075 0 01-.006.125c-.598.344-1.22.635-1.873.877a.075.075 0 00-.041.105c.36.687.772 1.341 1.225 1.962a.077.077 0 00.084.028 19.96 19.96 0 006.002-2.981.076.076 0 00.032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 00-.031-.028z" />
+                    </svg>
+                    ENTER DISCORD HQ
+                </a>
+                <p class="join-note">Response within 48 hours. Unless we're mid-war. Then maybe 72.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="footer-inner">
+            <div class="footer-logo"><span class="logo-ind">IND</span><span
+                    class="logo-sep">—</span><span>Territorial.io</span></div>
+            <p class="footer-tagline">Made with strategy and mild aggression.</p>
+            <div class="footer-links">
+                <a href="https://dsc.gg/indtt" target="_blank" rel="noopener">Discord HQ</a>
+                <span class="footer-div">·</span>
+                <a href="https://territorial.io" target="_blank" rel="noopener">Territorial.io</a>
+            </div>
+            <p class="footer-copy">© 2025 IND Clan. All territories reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
